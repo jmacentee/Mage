@@ -401,3 +401,4 @@ FodyWeavers.xsd
 *.sln.iml
 .fuse/
 debugging_screenshots/
+Mage/Properties/create-lan-cert.ps1
