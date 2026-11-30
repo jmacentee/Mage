@@ -676,13 +676,11 @@ table.scoresheet {
         border-left: 0;
         border-right: 0;
         margin-bottom: 0;
-        padding-bottom: env(safe-area-inset-bottom, 0px);
+        padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 10px);
         z-index: 100;
     }
 
-    #app footer.sticky::before {
-        backdrop-filter: none;
-    }
+
 
     #app footer.sticky button {
         margin: 3px;
