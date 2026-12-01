@@ -2,7 +2,7 @@
   "name": "Mage",
   "short_name": "Mage",
   "description": "Mage card game",
-  "start_url": "/",
+  "start_url": "/Mage/",
   "display": "standalone",
   "background_color": "#1a1a2e",
   "theme_color": "#1a1a2e",
